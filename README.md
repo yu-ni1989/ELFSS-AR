@@ -1,6 +1,6 @@
 # ELFSS-AR
 
-Official PyTorch implementation of **"Training-Free Entity-Level Few-Shot Segmentation of Remote Sensing Images with Advection Refinement"**.
+Official PyTorch implementation of ELFSS-AR which is presented in **"Training-Free Entity-Level Few-Shot Segmentation of Remote Sensing Images with Advection Refinement"**.
 
 ### Links
 
